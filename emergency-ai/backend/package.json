@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.92.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "grok-sdk": "^0.0.1-security",
+    "groq-sdk": "^1.1.2"
+  }
+}
